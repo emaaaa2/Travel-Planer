@@ -1,0 +1,65 @@
+{
+  "trips": [
+    {
+      "id": "1",
+      "name": "Paris Getaway",
+      "country": "France",
+      "date": "2024-03-15",
+      "notes": "Visited the Eiffel Tower and Louvre Museum. Amazing food!"
+    },
+    {
+      "id": "2",
+      "name": "Tokyo Adventure",
+      "country": "Japan",
+      "date": "2024-06-20",
+      "notes": "Explored Shibuya and Akihabara. Must try ramen!"
+    },
+    {
+      "id": "3",
+      "name": "Cairo Explorer",
+      "country": "Egypt",
+      "date": "2024-09-10",
+      "notes": "Pyramids of Giza were breathtaking!"
+    },
+    {
+      "id": "4",
+      "name": "New York City",
+      "country": "USA",
+      "date": "2025-01-05",
+      "notes": "Times Square and Central Park were highlights."
+    }
+  ],
+  "bucketlist": [
+    {
+      "id": "1",
+      "name": "Santorini",
+      "country": "Greece",
+      "visited": true
+    },
+    {
+      "id": "2",
+      "name": "Machu Picchu",
+      "country": "Peru",
+      "visited": false
+    },
+    {
+      "id": "3",
+      "name": "Bali",
+      "country": "Indonesia",
+      "visited": true
+    },
+    {
+      "id": "4",
+      "name": "Northern Lights",
+      "country": "Norway",
+      "visited": false
+    },
+    {
+      "id": "5",
+      "name": "Safari",
+      "country": "Kenya",
+      "visited": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
